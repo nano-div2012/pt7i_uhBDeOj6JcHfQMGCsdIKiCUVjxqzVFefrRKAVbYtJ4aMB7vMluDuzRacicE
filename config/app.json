@@ -1,6 +1,12 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "Aurix",
+  "packageName": "com.web2apk.app",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "notification",
+    "audio",
+    "location",
+    "wifi_state",
+    "wake_lock"
+  ]
 }
